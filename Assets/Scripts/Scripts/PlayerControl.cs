@@ -16,7 +16,7 @@ public class PlayerControl : MonoBehaviour
     {
         rb2d = GetComponent<Rigidbody2D>();
 
-        // Calcula os limites baseado no tamanho da cÃ¢mera e da raquete
+        // Calcula os limites baseado no tamanho da camera e da raquete
         float camHeight = Camera.main.orthographicSize;
         float paddleHalfHeight = transform.localScale.y / 2f;
         boundY = camHeight - paddleHalfHeight;

@@ -150,8 +150,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   maxScore: 10
   layout: {fileID: 11400000, guid: 1c4340da290d70a41b94bbb55a0f96bc, type: 2}
-  theBall: {fileID: 0}
-  gameEnded: 0
 --- !u!4 &28539469
 Transform:
   m_ObjectHideFlags: 0
@@ -336,8 +334,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   initialSpeed: 10
-  rb2d: {fileID: 0}
-  isGameActive: 1
 --- !u!1 &291059808
 GameObject:
   m_ObjectHideFlags: 0
@@ -519,9 +515,6 @@ MonoBehaviour:
   moveUp: 273
   moveDown: 274
   speed: 10
-  boundY: 0
-  rb2d: {fileID: 0}
-  canMove: 1
 --- !u!1 &367625293
 GameObject:
   m_ObjectHideFlags: 0
@@ -1115,9 +1108,6 @@ MonoBehaviour:
   moveUp: 119
   moveDown: 115
   speed: 10
-  boundY: 0
-  rb2d: {fileID: 0}
-  canMove: 1
 --- !u!1 &1345709477
 GameObject:
   m_ObjectHideFlags: 0
@@ -1242,8 +1232,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   initialSpeed: 10
-  rb2d: {fileID: 0}
-  isGameActive: 1
 --- !u!58 &1582220229
 CircleCollider2D:
   m_ObjectHideFlags: 0
